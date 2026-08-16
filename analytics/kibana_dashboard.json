@@ -1,0 +1,14 @@
+{
+  "version": "8.12.2",
+  "objects": [
+    {
+      "id": "news-analytics-dashboard",
+      "type": "dashboard",
+      "attributes": {
+        "title": "Real-Time News Stream Analytics",
+        "description": "Live visualization of news volume by category, sentiment analysis, and top sources.",
+        "panelsJSON": "[{\"version\":\"8.12.2\",\"type\":\"visualization\",\"gridData\":{\"x\":0,\"y\":0,\"w\":12,\"h\":10},\"panelIndex\":\"1\",\"embeddableConfig\":{},\"panelRefName\":\"panel_1\"}]"
+      }
+    }
+  ]
+}

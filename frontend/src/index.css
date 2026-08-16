@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #f7f4eb;
+    color: #111827;
+    font-family: 'Newsreader', Georgia, serif;
+  }
+}
+
+/* Custom classic newspaper scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #efe9da;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5b7a2;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a19077;
+}
