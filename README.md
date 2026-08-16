@@ -7,7 +7,7 @@
 [![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-Event_Driven-231F20.svg)](https://kafka.apache.org/)
 [![Qdrant](https://img.shields.io/badge/Qdrant-Vector_DB-dc2626.svg)](https://qdrant.tech/)
 [![Elasticsearch](https://img.shields.io/badge/Elasticsearch-Analytics-005571.svg)](https://www.elastic.co/)
-[![Gemini 2.0](https://img.shields.io/badge/Google_Gemini-2.0_Flash-4285F4.svg)](https://ai.google.dev/)
+
 
 > **PulseNews AI (FlashFeed AI)** is a real-time, distributed AI news ingestion, retrieval-augmented generation (RAG), and stream analytics platform. It continuously processes live news dispatches from global RSS feeds, indexes articles into vector and full-text databases, streams updates instantly via WebSockets, and provides grounded AI conversational search powered by **RAG-powered conversational AI**.
 
