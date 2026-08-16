@@ -31,50 +31,29 @@
 ## 🤖 AI / ML Stack
 
 - Google Gemini API
-- Sentence Transformers
-- `all-MiniLM-L6-v2` Embeddings
 - Qdrant Vector Database
 - RAG (Retrieval-Augmented Generation)
 
 ## 📊 Search & Analytics
 
 - Elasticsearch 8.x
-- Kibana
-- Hybrid Semantic + Full-Text Search
 - Real-Time News Analytics
 
 ## 🌐 Frontend
 
 - React
 - Vite
-- Tailwind CSS
 - WebSocket Client
-- Recharts
-- Lucide Icons
 
 ## 📰 News Processing
 
-- Global RSS Feeds
-- Multi-Category News Ingestion
 - Content Deduplication
 - Sentiment Analysis
 - Keyword Extraction
 
 ## 🐳 Infrastructure
 
-- Docker
-- Docker Compose
-- Kafka + Zookeeper
-- Qdrant
-- Elasticsearch
-- Kibana
-
-## 🎨 UI & Design
-
-- Classic Editorial Newspaper Theme
-- Warm Beige Aesthetic
-- Newsreader & Playfair Display Typography
-- Responsive Dashboard
+- Docker (fully containerized deployment)
 
 ## 🏛️ System Architecture
 
@@ -98,10 +77,14 @@
 
 ### 🟢 Dashboard Overview
 <img width="1349" height="738" alt="image" src="https://github.com/user-attachments/assets/2bc4598b-0d91-4caf-a32b-f668b6e404ce" />
+
 ### 🟢 AI Search
-<img width="520" height="752" alt="image" src="https://github.com/user-attachments/assets/91f210e6-f952-4964-9760-c99a5affb4ce" />
-### 🟢 Kibana Dashboard
-<img width="1263" height="466" alt="Screenshot 2026-08-16 at 11 17 09 AM" src="https://github.com/user-attachments/assets/fa7fa74d-2ebd-4f92-ab9c-de0d7643b742" />
+
+<img width="520" height="752" alt="Pulse News AI Search" src="https://github.com/user-attachments/assets/91f210e6-f952-4964-9760-c99a5affb4ce" />
+
+### 🟢 Kibana Analytics Dashboard
+
+<img width="1263" height="466" alt="Pulse News Kibana Dashboard" src="https://github.com/user-attachments/assets/fa7fa74d-2ebd-4f92-ab9c-de0d7643b742" />
 
 
 ---
