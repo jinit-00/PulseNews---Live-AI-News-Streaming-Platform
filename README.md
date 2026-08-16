@@ -12,31 +12,74 @@
 > **PulseNews AI (FlashFeed AI)** is a real-time, distributed AI news ingestion, retrieval-augmented generation (RAG), and stream analytics platform. It continuously processes live news dispatches from global RSS feeds, indexes articles into vector and full-text databases, streams updates instantly via WebSockets, and provides grounded AI conversational search powered by **Google Gemini 2.0**.
 
 ---
+# ⚙️ Tech Stack
+
+## 🖥 Backend
+
+- Python 3.11+
+- FastAPI
+- Uvicorn
+- WebSocket
+- Pydantic
+
+## 🔄 Streaming & Messaging
+
+- Apache Kafka
+- Event-driven architecture
+- In-memory Event Bus (fallback mode)
+
+## 🤖 AI / ML Stack
+
+- Google Gemini API
+- Sentence Transformers
+- `all-MiniLM-L6-v2` Embeddings
+- Qdrant Vector Database
+- RAG (Retrieval-Augmented Generation)
+
+## 📊 Search & Analytics
+
+- Elasticsearch 8.x
+- Kibana
+- Hybrid Semantic + Full-Text Search
+- Real-Time News Analytics
+
+## 🌐 Frontend
+
+- React
+- Vite
+- Tailwind CSS
+- WebSocket Client
+- Recharts
+- Lucide Icons
+
+## 📰 News Processing
+
+- Global RSS Feeds
+- Multi-Category News Ingestion
+- Content Deduplication
+- Sentiment Analysis
+- Keyword Extraction
+
+## 🐳 Infrastructure
+
+- Docker
+- Docker Compose
+- Kafka + Zookeeper
+- Qdrant
+- Elasticsearch
+- Kibana
+
+## 🎨 UI & Design
+
+- Classic Editorial Newspaper Theme
+- Warm Beige Aesthetic
+- Newsreader & Playfair Display Typography
+- Responsive Dashboard
 
 ## 🏛️ System Architecture
 
-```
-[News RSS Feeds] (World, Tech, Business, Sports, Science, Local)
-       │
-       ▼
-[NewsFetcher & Sentiment Pipeline] ──(Deduplication + Lexicon Sentiment)
-       │
-       ├─────────────────────────────────────────┐
-       ▼                                         ▼
-[Kafka Topic / Event Bus: news.raw]     [FastAPI WebSocket Manager]
-       │                                         │
-       ├─────────────────────────┐               ▼
-       ▼                         ▼        [React UI Live Feed]
-[Qdrant Vector DB]    [Elasticsearch Indexer]   (Instant Push Update)
- (384d Embeddings)     (Full-Text & Analytics)
-       │                         │
-       └───────────┬─────────────┘
-                   ▼
-         [RAG Chat Engine]
-                   │
-                   ▼
-      [Google Gemini API] ──► [Grounded AI Answer + Citations]
-```
+<img width="672" height="567" alt="image" src="https://github.com/user-attachments/assets/a3ba606a-3f51-452e-a561-d968ebb6340b" />
+
 
 ---
 
@@ -50,87 +93,16 @@
 
 ---
 
-## 🛠️ Tech Stack
-
-- **Backend**: Python 3.11, FastAPI, Uvicorn, Pydantic
-- **Event Streaming**: Apache Kafka, Confluent Kafka Python
-- **Vector DB & Embeddings**: Qdrant, `sentence-transformers/all-MiniLM-L6-v2`
-- **Analytics & Search**: Elasticsearch 8.x, Kibana
-- **LLM Engine**: Google Gemini API (`google-genai` SDK, `gemini-flash-latest`)
-- **Frontend**: React, Vite, Tailwind CSS, Recharts, Lucide Icons
-
 ---
+## 📸 Analytics Example Screenshots
 
-## 🚀 Quick Start Guide
+### 🟢 Dashboard Overview
+<img width="1349" height="738" alt="image" src="https://github.com/user-attachments/assets/2bc4598b-0d91-4caf-a32b-f668b6e404ce" />
+### 🟢 AI Search
+<img width="520" height="752" alt="image" src="https://github.com/user-attachments/assets/91f210e6-f952-4964-9760-c99a5affb4ce" />
+### 🟢 Kibana Dashboard
+<img width="1263" height="466" alt="Screenshot 2026-08-16 at 11 17 09 AM" src="https://github.com/user-attachments/assets/fa7fa74d-2ebd-4f92-ab9c-de0d7643b742" />
 
-### 1. Clone & Set Up Environment
-
-```bash
-git clone https://github.com/jinit-00/PulseNews---Live-AI-News-Streaming-Platform.git
-cd PulseNews---Live-AI-News-Streaming-Platform
-
-# Create Python Virtual Environment
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-```
-
-### 2. Configure Environment Variables
-
-Copy `.env.example` to `.env` and set your `GEMINI_API_KEY`:
-
-```bash
-cp .env.example .env
-```
-
-Edit `.env`:
-```env
-GEMINI_API_KEY=your_actual_gemini_api_key
-```
-
-### 3. Run Backend FastAPI Server
-
-```bash
-source venv/bin/activate
-uvicorn api.main:app --host 0.0.0.0 --port 8000
-```
-
-### 4. Run Frontend React App
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Open **`http://localhost:3000`** in your browser!
-
----
-
-## 🐳 Running with Docker Compose (Full Stack)
-
-To launch the full distributed cluster with Kafka, Zookeeper, Qdrant, Elasticsearch, Kibana, FastAPI, and React:
-
-```bash
-docker-compose up --build -d
-```
-
-- **React Live UI**: `http://localhost:3000`
-- **FastAPI Documentation**: `http://localhost:8000/docs`
-- **Kibana Analytics Dashboard**: `http://localhost:5601`
-- **Qdrant Vector Console**: `http://localhost:6333/dashboard`
-
----
-
-## 📡 REST & WebSocket API Documentation
-
-- `GET /health`: Cluster health status and connectivity metrics.
-- `GET /news?category={all|world|tech|business|sports|science|local}`: Paginated news feed.
-- `POST /news/trigger-fetch`: Triggers an immediate manual RSS fetch cycle.
-- `POST /chat`: Grounded RAG conversational endpoint powered by Gemini AI.
-- `GET /analytics/summary`: Aggregate analytics metrics for volume, sentiment, and trending keywords.
-- `WS /ws/news`: Real-time WebSocket push stream.
-- `WS /ws/chat`: Streaming WebSocket chat endpoint.
 
 ---
 
